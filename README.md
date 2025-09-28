@@ -1,0 +1,1 @@
+personal nu-shell scripts
